@@ -16,3 +16,5 @@
 #today #prompt{font:italic clamp(23px,3vw,34px)/1.4 var(--serif);max-width:680px;margin:22px auto 10px;color:#403728}
 #today .button{display:inline-flex;margin:26px auto 12px;background:#374b41;color:white;height:auto;min-height:50px;white-space:normal;padding:14px 22px}
 @media(max-width:760px){.study{display:block}.reading{padding-left:15px}}
+
+#today #reflection{max-width:640px;margin:22px auto 0;color:#253f37;font:normal clamp(18px,2vw,22px)/1.6 var(--serif);min-height:0} #today #prompt{font-size:clamp(20px,2vw,26px)}
