@@ -18,3 +18,5 @@
 @media(max-width:760px){.study{display:block}.reading{padding-left:15px}}
 
 #today #reflection{max-width:640px;margin:22px auto 0;color:#253f37;font:normal clamp(18px,2vw,22px)/1.6 var(--serif);min-height:0} #today #prompt{font-size:clamp(20px,2vw,26px)}
+
+#daily-text{white-space:pre-line;overflow-wrap:anywhere;max-width:640px;margin:24px auto;text-align:left;font:normal clamp(18px,2vw,21px)/1.7 var(--serif);color:#253f37}
