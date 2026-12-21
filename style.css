@@ -28,3 +28,10 @@
 .city-groups span{color:#866334;font:22px var(--font)}
 .city-groups a:is(:hover,:focus-visible){color:#785627;text-decoration:underline;text-underline-offset:5px}
 @media(max-width:700px){.city-groups{grid-template-columns:1fr}.city-groups a{padding:16px 2px}}
+
+#privacy-panel{position:fixed;z-index:200;right:14px;bottom:14px;width:min(420px,100% - 28px);max-height:58vh;overflow:auto;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 6px 32px #24372d22;color:var(--ink);font:14px/1.5 var(--font)}
+#privacy-panel p{margin:8px 0;font-size:13px}
+#privacy-panel a{text-decoration:underline}
+#privacy-panel div{display:flex;gap:8px;margin-top:14px}
+#privacy-panel button{flex:1;background:var(--ink);color:white;min-height:44px;border-radius:22px;font:inherit;cursor:pointer}
+#privacy-settings{color:inherit;text-decoration:underline;font-size:inherit}
