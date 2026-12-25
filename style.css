@@ -52,3 +52,5 @@
 .aa-symbol img{width:92px;height:92px;object-fit:contain;filter:invert(68%) sepia(18%) saturate(650%) hue-rotate(356deg) brightness(90%)}
 @media (max-width:900px){.aa-symbol img{width:70px;height:70px}}
 @media (max-width:600px){.aa-symbol img{width:65px;height:65px}}
+
+.aa-symbol img{display:block!important;width:70px!important;height:70px!important;max-width:70px!important;max-height:70px!important;object-fit:contain!important}
