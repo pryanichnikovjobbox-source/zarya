@@ -35,3 +35,10 @@
 #privacy-panel div{display:flex;gap:8px;margin-top:14px}
 #privacy-panel button{flex:1;background:var(--ink);color:white;min-height:44px;border-radius:22px;font:inherit;cursor:pointer}
 #privacy-settings{color:inherit;text-decoration:underline;font-size:inherit}
+
+/* Постоянный список 12 традиций */
+.tradition-list{list-style:none;margin:2.5rem 0 0;padding:0;border-top:1px solid rgba(31,67,58,.18)}
+.tradition-list li{display:grid;grid-template-columns:10rem 1fr;gap:1.5rem;padding:1.35rem 0;border-bottom:1px solid rgba(31,67,58,.18);font-size:1.05rem;line-height:1.55}
+.tradition-list strong{font-family:var(--sans,sans-serif);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:#b48645}
+.tradition-list span{max-width:62rem}
+@media (max-width:700px){.tradition-list li{display:block}.tradition-list strong{display:block;margin-bottom:.45rem}}
