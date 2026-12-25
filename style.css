@@ -36,6 +36,11 @@
 #privacy-panel button{flex:1;background:var(--ink);color:white;min-height:44px;border-radius:22px;font:inherit;cursor:pointer}
 #privacy-settings{color:inherit;text-decoration:underline;font-size:inherit}
 
+.traditions-toggle{border-top:1px solid #ccd3c4}
+.traditions-toggle>summary{justify-content:space-between;padding:1.1rem 0;font-size:1rem;font-weight:600}
+.traditions-toggle>summary .plus::before,.traditions-toggle>summary .plus::after{background:currentColor}
+.traditions-toggle:not([open]) .hide-list,.traditions-toggle[open] .show-list{display:none}
+.traditions-toggle[open]>summary{margin-bottom:.5rem}
 .aa-traditions{max-width:90ch;margin:0 0 2rem;padding-inline-start:2em;list-style:decimal outside;font-size:1rem;line-height:1.65}
 .aa-traditions li{padding-inline-start:.35em}
 .aa-traditions li+li{margin-top:1em}
