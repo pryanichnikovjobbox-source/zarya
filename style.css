@@ -48,3 +48,7 @@
 .tradition-item strong{display:block;font-family:var(--sans,sans-serif);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:#b48645;white-space:nowrap}
 .tradition-item span{display:block;max-width:62rem}
 @media (max-width:700px){.tradition-item{display:block}.tradition-item strong{margin-bottom:.45rem}}
+
+.aa-symbol img{width:92px;height:92px;object-fit:contain;filter:invert(68%) sepia(18%) saturate(650%) hue-rotate(356deg) brightness(90%)}
+@media (max-width:900px){.aa-symbol img{width:70px;height:70px}}
+@media (max-width:600px){.aa-symbol img{width:65px;height:65px}}
