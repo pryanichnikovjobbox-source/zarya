@@ -54,3 +54,11 @@
 @media (max-width:600px){.aa-symbol img{width:65px;height:65px}}
 
 .aa-symbol img{display:block!important;width:70px!important;height:70px!important;max-width:70px!important;max-height:70px!important;object-fit:contain!important}
+
+/* Синяя шапка в стиле блока о содружестве */
+.header{background:#1f5878;color:#eef5f8;border-bottom-color:#2d6d8d}
+.header nav a:after{background:#a9c7d3}
+.nav-call{border-color:#9fc1d1;color:#eef5f8}
+.menu{border-color:#9fc1d1}.menu span{background:#eef5f8}
+.header .brand-sun{color:#d7ad68}
+@media(max-width:800px){.header nav{background:#1f5878;border-bottom-color:#2d6d8d}}
