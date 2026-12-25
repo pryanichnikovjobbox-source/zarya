@@ -78,3 +78,5 @@ footer{background:#1f5878;color:#eef5f8;border-top-color:#2d6d8d}
 @media(max-width:580px){.brand-aa-logo{width:37px;height:37px}.seal-aa-logo{width:25px;height:25px}}
 
 .brand-aa-logo,.aa-symbol img{filter:brightness(0) invert(1)!important}
+
+@media(min-width:801px){.aa-symbol span{font-size:11px;letter-spacing:1.5px;line-height:1.8;max-width:180px;color:#c6dce5}}
