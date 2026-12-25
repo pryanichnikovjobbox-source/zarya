@@ -62,3 +62,11 @@
 .menu{border-color:#9fc1d1}.menu span{background:#eef5f8}
 .header .brand-sun{color:#d7ad68}
 @media(max-width:800px){.header nav{background:#1f5878;border-bottom-color:#2d6d8d}}
+
+/* Синий подвал в единой палитре с шапкой */
+footer{background:#1f5878;color:#eef5f8;border-top-color:#2d6d8d}
+.footer-main{border-bottom-color:#4b7d96}
+.footer-main .brand-sun{color:#d7ad68}
+.footer-main .brand-name,.footer-links a,.back-top{color:#eef5f8}
+.footer-bottom{color:#b9d1dc}
+.footer-main .back-top{border-color:#9fc1d1}
