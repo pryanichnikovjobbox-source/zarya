@@ -85,3 +85,10 @@ footer{background:#1f5878;color:#eef5f8;border-top-color:#2d6d8d}
 
 @media(min-width:801px){.aa-symbol span{font-size:16px;letter-spacing:1.8px;line-height:1.7;max-width:250px}}
 @media(max-width:800px){.aa-symbol span{font-size:10px;letter-spacing:1.35px;line-height:1.7;max-width:190px}}
+
+/* Единый список традиций */
+.traditions-all > summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:14px}
+.traditions-all > summary::-webkit-details-marker{display:none}
+.traditions-all .tradition-item{border-top:1px solid var(--line);padding:18px 0}
+.traditions-all .tradition-summary{font-weight:600;display:flex;align-items:center;gap:12px}
+.traditions-all .tradition-item p{margin:10px 0 0 42px}
